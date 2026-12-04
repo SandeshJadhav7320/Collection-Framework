@@ -17,6 +17,13 @@ public class Student
         ll.add(name);
       }
 
+      System.out.println("Add student at first position. And Enter the name of user ");
+      String firstname=sc.next();
+      ll.addFirst(firstname);
+
+    
+
+
       System.out.println(ll);
     }
 }
