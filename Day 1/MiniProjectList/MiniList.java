@@ -179,5 +179,152 @@ public class MiniList
     // System.out.println("Total number of employess ");
     // int totalemployee= employee.size();
     // System.out.println(totalemployee);
+
+    // Heighest salary of the employee
+    // Employee maxSalary=employee.get(0);
+    // for(Employee e:employee)
+    // {
+    //     if(e.getSalary()>maxSalary.getSalary())
+    //     {
+    //         maxSalary=e;
+    //     }
+    // }
+
+    // System.out.println("Highest Salary of the employee is  "+maxSalary);
+
+    // Using stream api
+
+    // Employee heighest=employee.stream()
+    //     .max(Comparator.comparingDouble(Employee::getSalary))
+    //     .orElse(null);
+
+    // System.out.println("Highest Salary of the employee is  "+heighest);
+
+    // Second heighest salary
+    // Employee maxSalary = null;
+    // Employee secondSalary = null;
+
+    // for(Employee e:employee)
+    // {
+    //     if(maxSalary==null || e.getSalary()>maxSalary.getSalary())
+    //     {
+    //         secondSalary=maxSalary;
+    //         maxSalary=e;
+    //     }
+
+    //     else if(secondSalary==null  || e.getSalary()>secondSalary.getSalary())
+    //     {
+    //         e=secondSalary;
+    //     }
+    // }
+
+    // System.out.println("Second heightest salary is "+secondSalary);
+
+    // Thired Highest salary
+
+    // Employee maxSalary = null;
+    // Employee secondSalary = null;
+    // Employee thirdSalary = null;
+
+    // for(Employee e : employee)
+    // {
+    //     double salary = e.getSalary();
+
+    //     if(maxSalary == null || salary > maxSalary.getSalary())
+    //     {
+    //         thirdSalary = secondSalary;
+    //         secondSalary = maxSalary;
+    //         maxSalary = e;
+    //     }
+    //     else if(secondSalary == null || salary > secondSalary.getSalary())
+    //     {
+    //         thirdSalary = secondSalary;
+    //         secondSalary = e;
+    //     }
+    //     else if(thirdSalary == null || salary > thirdSalary.getSalary())
+    //     {
+    //         thirdSalary = e;
+    //     }
+    // }
+
+    // if(thirdSalary != null)
+    // {
+    //     System.out.println("Third highest salary: " + thirdSalary);
+    // }
+    // else
+    // {
+    //     System.out.println("Third highest salary is not available");
+    // }
+
+    // Duplicate salary
+
+    // for(int i=0;i<employee.size();i++)
+    // {
+    //     for(int j=i+1;j<employee.size();j++)
+    //     {
+    //         if(employee.get(i).getSalary()==employee.get(j).getSalary())
+    //         {
+    //             System.out.println("duplicate salary is :"+employee.get(i).getSalary());
+    //         }
+    //     }
+    // }
+
+
+    // // Lower Salary of the employee
+    // Employee lowest=employee.get(0);
+    // for(Employee e:employee)
+    // {
+    //     if(e.getSalary()<lowest.getSalary())
+    //     {
+    //         lowest=e;
+    //     }
+    // }
+
+    // System.out.println("Lowset salary is : "+lowest);
+
+    // Reverse array list 
+    // List<String> al=new ArrayList<>();
+    // al.add("Sandesh");
+    // al.add("Vivek");
+    // al.add("Suraj");
+    // al.add("Harsh");
+
+    // int length=al.size();
+    // for(int i =length-1;i>=0;i--)
+    // {
+    //     System.out.println(al.get(i));
+    // }
+
+    // //Reverse using collection method 
+    // Collections.reverse(al);
+    // System.out.println("Reversed ArrayList: " + al);
+
+
+    // // User having same name 
+    // for(int i=0;i<employee.size();i++)
+    // {
+    //     for(int j=i+1;j<employee.size();j++)
+    //     {
+    //         if(employee.get(i).getName().equalsIgnoreCase(employee.get(j).getName()))
+    //         {
+    //             System.out.println("Duplicate name is : "+employee.get(i).getName());
+    //         }
+    //     }
+    // }
+
+
+    // // Average salary of all employess
+    // int totaluser=employee.size();
+    //     double totalSalary=0;
+    //     for(Employee e:employee)
+    //     {
+    //         totalSalary+=e.getSalary();
+    //     }
+
+    // System.out.println("Total Salary is : "+totalSalary);
+    // System.out.println("Average of all employee "+(totalSalary/totaluser));
+
+    
+
     }
 }
