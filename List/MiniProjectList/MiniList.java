@@ -324,7 +324,48 @@ public class MiniList
     // System.out.println("Total Salary is : "+totalSalary);
     // System.out.println("Average of all employee "+(totalSalary/totaluser));
 
+    // // Search employee by name
+    // System.out.println("Enter the empployee name ");
+    // String empname=sc.nextLine();
+    // for(Employee e: employee)
+    // {
+    //     if(e.getName().equals(empname))
+    //     {
+    //         System.out.println(e);
+    //     }
+    // }
+
+    // employees who salary is bettween 30000 to 50000
+
+    // for(Employee e :employee)
+    // {
+    //     if(e.getSalary()>30000 && e.getSalary()<50000)
+    //     {
+    //         System.out.println(e);
+    //     }
+    // }
+
+    // remove employee whos salary is less the 25000
+
+    // boolean delete=employee.removeIf(e ->e.getSalary()<25000);
+    // if(delete)
+    // {
+    //     System.out.println("Delete employee successfuly");
+    // }
+    // else
+    // {
+    //     System.out.println("Employee not found");
+    // }
     
+
+    // for(Employee employee2 : employee)
+    //     {
+    //         System.out.println(employee2);
+    //     }
+
+    
+
+
 
     }
 }
